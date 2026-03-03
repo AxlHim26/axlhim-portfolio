@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AxlHim26 | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Particle canvas background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>AxlHim<span class="logo-accent">26</span><span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting animate-fade-up">👋 Hello World, I'm</p>
+      <h1 class="hero-name animate-fade-up delay-1">
+        <span class="gradient-text">AxlHim26</span>
+      </h1>
+      <div class="hero-roles animate-fade-up delay-2">
+        <span class="role-prefix">I'm a </span>
+        <span class="typed-text" id="typed-text"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-desc animate-fade-up delay-3">
+        Passionate about crafting beautiful digital experiences with clean code and thoughtful design. Let's build something amazing together.
+      </p>
+      <div class="hero-cta animate-fade-up delay-4">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+      <div class="hero-socials animate-fade-up delay-5">
+        <a href="https://github.com/AxlHim26" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="Twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual animate-fade-left delay-2">
+      <div class="hero-card glass-card">
+        <div class="code-window">
+          <div class="code-window-header">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="code-filename">portfolio.js</span>
+          </div>
+          <pre class="code-block"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-prop">name</span>: <span class="code-string">"AxlHim26"</span>,
+  <span class="code-prop">role</span>: <span class="code-string">"Full Stack Dev"</span>,
+  <span class="code-prop">passion</span>: <span class="code-string">"Building cool stuff"</span>,
+  <span class="code-prop">skills</span>: [
+    <span class="code-string">"React"</span>, <span class="code-string">"Node.js"</span>,
+    <span class="code-string">"TypeScript"</span>, <span class="code-string">"Python"</span>
+  ],
+  <span class="code-prop">status</span>: <span class="code-string">"Available 🚀"</span>
+};</code></pre>
+        </div>
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span>Open to opportunities</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator animate-bounce">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-image-wrapper">
+            <div class="about-image-bg"></div>
+            <div class="about-avatar glass-card">
+              <div class="avatar-inner">
+                <i class="fas fa-code avatar-icon"></i>
+              </div>
+              <div class="floating-badge badge-1 glass-card">
+                <i class="fas fa-star"></i>
+                <span>3+ Years Exp</span>
+              </div>
+              <div class="floating-badge badge-2 glass-card">
+                <i class="fas fa-project-diagram"></i>
+                <span>20+ Projects</span>
+              </div>
+              <div class="floating-badge badge-3 glass-card">
+                <i class="fas fa-smile"></i>
+                <span>Happy Client</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3 class="about-subtitle">Full Stack Developer & UI/UX Enthusiast</h3>
+          <p class="about-text">
+            Hi! I'm <strong>AxlHim26</strong>, a passionate developer who loves turning complex problems into elegant, scalable solutions. I specialize in building modern web applications with a focus on performance and user experience.
+          </p>
+          <p class="about-text">
+            When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or leveling up my design skills to create more intuitive interfaces.
+          </p>
+          <div class="about-facts">
+            <div class="fact-item">
+              <div class="fact-number gradient-text">20+</div>
+              <div class="fact-label">Projects Completed</div>
+            </div>
+            <div class="fact-item">
+              <div class="fact-number gradient-text">3+</div>
+              <div class="fact-label">Years Experience</div>
+            </div>
+            <div class="fact-item">
+              <div class="fact-number gradient-text">10+</div>
+              <div class="fact-label">Technologies</div>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary" download>
+            <i class="fas fa-download"></i>
+            <span>Download CV</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <!-- Frontend -->
+        <div class="skill-category glass-card">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <i class="fas fa-palette"></i>
+            </div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="skill-icon" />
+                <span>React.js</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" class="skill-icon" />
+                <span>TypeScript</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-icon" />
+                <span>HTML / CSS</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" class="skill-icon" />
+                <span>Next.js</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              <span class="skill-pct">80%</span>
+            </div>
+          </div>
+        </div>
+        <!-- Backend -->
+        <div class="skill-category glass-card">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <i class="fas fa-server"></i>
+            </div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" class="skill-icon" />
+                <span>Node.js</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="skill-icon" />
+                <span>Python</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              <span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" class="skill-icon" />
+                <span>MongoDB</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="skill-icon" />
+                <span>PostgreSQL</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              <span class="skill-pct">75%</span>
+            </div>
+          </div>
+        </div>
+        <!-- Tools -->
+        <div class="skill-category glass-card">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>Tools & DevOps</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="skill-icon" />
+                <span>Git / GitHub</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" class="skill-icon" />
+                <span>Docker</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+              <span class="skill-pct">72%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" class="skill-icon" />
+                <span>Linux</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" class="skill-icon" />
+                <span>Figma</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              <span class="skill-pct">70%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Tech badges -->
+      <div class="tech-badges">
+        <span class="tech-badge">React</span>
+        <span class="tech-badge">TypeScript</span>
+        <span class="tech-badge">Node.js</span>
+        <span class="tech-badge">Python</span>
+        <span class="tech-badge">Next.js</span>
+        <span class="tech-badge">MongoDB</span>
+        <span class="tech-badge">PostgreSQL</span>
+        <span class="tech-badge">Docker</span>
+        <span class="tech-badge">Git</span>
+        <span class="tech-badge">REST API</span>
+        <span class="tech-badge">GraphQL</span>
+        <span class="tech-badge">Tailwind CSS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web App</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="api">API</button>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass-card" data-category="web">
+          <div class="project-image">
+            <div class="project-image-bg" style="--hue: 250"></div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View live demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/AxlHim26" target="_blank" rel="noopener" class="project-link" aria-label="View source code"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="project-icon-wrap">
+              <i class="fas fa-shopping-cart project-icon"></i>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Web App</span>
+              <span class="project-tag">Featured</span>
+            </div>
+            <h3 class="project-title">E-Commerce Platform</h3>
+            <p class="project-desc">A full-featured online store with real-time inventory, payment integration, and an admin dashboard built with Next.js and Stripe.</p>
+            <div class="project-tech">
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>Stripe</span>
+              <span>MongoDB</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card glass-card" data-category="web">
+          <div class="project-image">
+            <div class="project-image-bg" style="--hue: 180"></div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View live demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/AxlHim26" target="_blank" rel="noopener" class="project-link" aria-label="View source code"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="project-icon-wrap">
+              <i class="fas fa-comments project-icon"></i>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Web App</span>
+            </div>
+            <h3 class="project-title">Real-time Chat App</h3>
+            <p class="project-desc">A feature-rich messaging app with real-time communication, rooms, file sharing, and end-to-end encryption using Socket.IO.</p>
+            <div class="project-tech">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>Socket.IO</span>
+              <span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card glass-card" data-category="api">
+          <div class="project-image">
+            <div class="project-image-bg" style="--hue: 320"></div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View live demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/AxlHim26" target="_blank" rel="noopener" class="project-link" aria-label="View source code"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="project-icon-wrap">
+              <i class="fas fa-robot project-icon"></i>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">API</span>
+            </div>
+            <h3 class="project-title">AI Chatbot API</h3>
+            <p class="project-desc">A REST API wrapper for multiple AI models with rate limiting, caching, and a developer-friendly SDK for easy integration.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>Redis</span>
+              <span>Docker</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 4 -->
+        <div class="project-card glass-card" data-category="mobile">
+          <div class="project-image">
+            <div class="project-image-bg" style="--hue: 40"></div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View live demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/AxlHim26" target="_blank" rel="noopener" class="project-link" aria-label="View source code"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="project-icon-wrap">
+              <i class="fas fa-mobile-alt project-icon"></i>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Mobile</span>
+            </div>
+            <h3 class="project-title">Fitness Tracker App</h3>
+            <p class="project-desc">Cross-platform mobile app to track workouts, nutrition, and health metrics with beautiful charts and personalized insights.</p>
+            <div class="project-tech">
+              <span>React Native</span>
+              <span>Expo</span>
+              <span>Firebase</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 5 -->
+        <div class="project-card glass-card" data-category="web">
+          <div class="project-image">
+            <div class="project-image-bg" style="--hue: 150"></div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View live demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/AxlHim26" target="_blank" rel="noopener" class="project-link" aria-label="View source code"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="project-icon-wrap">
+              <i class="fas fa-chart-line project-icon"></i>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Web App</span>
+            </div>
+            <h3 class="project-title">Analytics Dashboard</h3>
+            <p class="project-desc">An interactive analytics dashboard with real-time data visualization, custom reports, and multi-tenant support.</p>
+            <div class="project-tech">
+              <span>React</span>
+              <span>D3.js</span>
+              <span>GraphQL</span>
+              <span>Node.js</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 6 -->
+        <div class="project-card glass-card" data-category="api">
+          <div class="project-image">
+            <div class="project-image-bg" style="--hue: 200"></div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View live demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/AxlHim26" target="_blank" rel="noopener" class="project-link" aria-label="View source code"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="project-icon-wrap">
+              <i class="fas fa-lock project-icon"></i>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">API</span>
+            </div>
+            <h3 class="project-title">Auth Microservice</h3>
+            <p class="project-desc">A robust authentication microservice supporting OAuth2, JWT, MFA, and role-based access control for enterprise apps.</p>
+            <div class="project-tech">
+              <span>Node.js</span>
+              <span>JWT</span>
+              <span>Redis</span>
+              <span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="projects-cta">
+        <a href="https://github.com/AxlHim26" target="_blank" rel="noopener" class="btn btn-outline">
+          <i class="fab fa-github"></i>
+          <span>View All on GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's talk</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">
+            I'm currently looking for new opportunities. Whether you have a question, a project idea, or just want to say hi — my inbox is always open!
+          </p>
+          <div class="contact-items">
+            <div class="contact-item glass-card">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-item-text">
+                <span class="contact-item-label">Location</span>
+                <span class="contact-item-value">Vietnam 🇻🇳</span>
+              </div>
+            </div>
+            <div class="contact-item glass-card">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-item-text">
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">axlhim26@example.com</span>
+              </div>
+            </div>
+            <div class="contact-item glass-card">
+              <div class="contact-item-icon"><i class="fab fa-github"></i></div>
+              <div class="contact-item-text">
+                <span class="contact-item-label">GitHub</span>
+                <span class="contact-item-value">@AxlHim26</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/AxlHim26" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form glass-card" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Your Name</label>
+            <div class="input-wrapper">
+              <i class="fas fa-user input-icon"></i>
+              <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <div class="input-wrapper">
+              <i class="fas fa-envelope input-icon"></i>
+              <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <div class="input-wrapper">
+              <i class="fas fa-tag input-icon"></i>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project..." required rows="5"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <span id="btn-text">Send Message</span>
+            <i class="fas fa-paper-plane" id="btn-icon"></i>
+          </button>
+          <div class="form-success" id="form-success">
+            <i class="fas fa-check-circle"></i>
+            <span>Message sent! I'll get back to you soon.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>AxlHim<span class="logo-accent">26</span><span class="logo-bracket">/&gt;</span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> AxlHim26. Designed &amp; Built with <span class="heart">♥</span> and lots of ☕</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <i class="fas fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
